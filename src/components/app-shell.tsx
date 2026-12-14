@@ -15,12 +15,12 @@ function Brand({ onNavigate }: { onNavigate?: () => void }) {
       className="group flex min-w-0 items-center gap-3 rounded-control focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal"
     >
       <span className="relative grid size-9 shrink-0 place-items-center rounded-control bg-signal-solid text-[10px] font-bold tracking-[-0.03em] text-ink">
-        P&amp;K
+        OH
         <span className="absolute -right-1 -top-1 size-2.5 rounded-full border-2 border-surface bg-ink" />
       </span>
       <span className="min-w-0">
         <span className="block truncate font-display text-sm font-semibold tracking-wide text-ink group-hover:text-white">
-          Pins Hub
+          Operations Hub
         </span>
         <span className="block text-[11px] text-muted">
           Operations console

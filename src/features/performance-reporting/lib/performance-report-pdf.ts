@@ -97,7 +97,7 @@ function buildContent({ month, metrics, previousMonth, previousMetrics }: Perfor
   commands.push(line(46, 74, 566, 74));
   commands.push(text("Portfolio demonstration only - all values are synthetic and locally stored.", 46, 54, 8, "F2", "0.35 0.48 0.65"));
   commands.push(text("No production systems, customer information, or external data sources are connected.", 46, 40, 8, "F1", "0.35 0.48 0.65"));
-  commands.push(text("Pins Hub | Operations Console", 432, 22, 7, "F1", "0.55 0.25 0.24"));
+  commands.push(text("Operations Hub | Portfolio Demo", 432, 22, 7, "F1", "0.55 0.25 0.24"));
   return commands.join("\n");
 }
 

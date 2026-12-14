@@ -10,11 +10,11 @@ Experienced internal operations users who move between dashboards, calculations,
 
 ## Product Purpose
 
-Pins Hub is a compact operational workspace that brings common business workflows into one dependable interface. Success means users can scan system state, compare figures, identify exceptions, and complete routine tasks without decorative friction or uncertainty.
+Operations Hub is a compact operational workspace that brings common business workflows into one dependable interface. Success means users can scan system state, compare figures, identify exceptions, and complete routine tasks without decorative friction or uncertainty.
 
 ## Brand Personality
 
-Precise, dependable, industrial. The voice is short, direct, and operational. Branding should be present through disciplined use of Pins & Knuckles red, not through promotional copy or visual spectacle.
+Precise, dependable, industrial. The voice is short, direct, and operational. Branding should be present through disciplined use of the signal red, not through promotional copy or visual spectacle.
 
 ## Anti-references
 

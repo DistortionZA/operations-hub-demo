@@ -1,6 +1,6 @@
 ---
 version: 1.1
-name: Pins Hub
+name: Operations Hub
 description: Compact dark operations console for experienced internal users.
 colors:
   canvas: "#0a0909"
@@ -30,11 +30,11 @@ spacing:
   contentMax: "80rem"
 ---
 
-# Pins Hub design system
+# Operations Hub design system
 
 ## Overview
 
-Pins Hub is a compact, dark operations console for experienced internal users. It should feel like dependable workshop equipment: precise, slightly industrial, quietly branded, and designed to disappear into the task. The interface is an operational product, not a marketing surface.
+Operations Hub is a compact, dark operations console for experienced internal users. It should feel like dependable workshop equipment: precise, slightly industrial, quietly branded, and designed to disappear into the task. The interface is an operational product, not a marketing surface.
 
 Runtime tokens are owned by `src/app/globals.css` and adapted into Tailwind through `tailwind.config.ts`. This document is the durable source of visual intent; token changes must be reflected in both runtime owners in the same changeset.
 
@@ -42,7 +42,7 @@ Runtime tokens are owned by `src/app/globals.css` and adapted into Tailwind thro
 
 Use near-black `canvas`, charcoal `surface`, and restrained `raised` surfaces to establish hierarchy with thin `line` borders. Warm off-white `ink` is the default foreground; `muted` remains readable for secondary information.
 
-Pins & Knuckles red `signal` is reserved for active navigation, selection, focus, and critical emphasis. `signal-solid` provides a darker accessible fill for primary actions with light text. Do not wash inactive surfaces in red. Muted blue `info` supports secondary data visualisation only. `success`, `warning`, and `negative` communicate real state and must be paired with text or icons.
+The signal red is reserved for active navigation, selection, focus, and critical emphasis. `signal-solid` provides a darker accessible fill for primary actions with light text. Do not wash inactive surfaces in red. Muted blue `info` supports secondary data visualisation only. `success`, `warning`, and `negative` communicate real state and must be paired with text or icons.
 
 ## Typography
 

@@ -58,7 +58,7 @@ function ReportPreview({ month, metrics, previousMonth, previousMetrics }: { mon
       <header className="report-header bg-[#131111] px-5 py-7 text-white sm:px-8 sm:py-9">
         <div className="flex flex-col gap-7 sm:flex-row sm:items-start sm:justify-between">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#eb625b]">Pins Hub | Operations Console</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#eb625b]">Operations Hub | Portfolio Demo</p>
             <h2 id="report-title" className="mt-3 font-display text-3xl font-semibold tracking-tight">Performance report</h2>
             <p className="mt-1 text-sm text-slate-300">{month.label} · Synthetic USD</p>
           </div>
