@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Pins Hub operations console</title>
+  <desc id="description">A dark operations console preview showing six connected portfolio modules.</desc>
+  <defs>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d43a32"/>
+      <stop offset="1" stop-color="#eb625b"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#302a2a" stroke-width="1" opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0a0909"/>
+  <rect x="44" y="42" width="1112" height="546" rx="12" fill="#131111" stroke="#302a2a" stroke-width="2"/>
+
+  <g transform="translate(92 88)">
+    <rect width="64" height="64" rx="10" fill="#d43a32"/>
+    <text x="32" y="39" text-anchor="middle" fill="#f2ede7" font-family="Arial, sans-serif" font-size="18" font-weight="700">P&amp;K</text>
+    <text x="88" y="25" fill="#f2ede7" font-family="Arial, sans-serif" font-size="25" font-weight="700">Pins Hub</text>
+    <text x="88" y="50" fill="#aba29a" font-family="Arial, sans-serif" font-size="14">OPERATIONS CONSOLE</text>
+  </g>
+
+  <g transform="translate(838 98)">
+    <rect width="258" height="38" rx="8" fill="#1b1818" stroke="#302a2a"/>
+    <circle cx="21" cy="19" r="5" fill="#7596bb"/>
+    <text x="38" y="24" fill="#aba29a" font-family="Arial, sans-serif" font-size="12">DEMO DATA</text>
+  </g>
+
+  <text x="92" y="218" fill="#f2ede7" font-family="Arial, sans-serif" font-size="40" font-weight="700">Operations overview</text>
+  <text x="92" y="260" fill="#aba29a" font-family="Arial, sans-serif" font-size="17">Dashboards, calculations, reports, invoices and reference material.</text>
+
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="700">
+    <g transform="translate(92 358)">
+      <rect width="310" height="74" rx="14" fill="#1b1818" stroke="#302a2a"/>
+      <circle cx="28" cy="26" r="5" fill="#d43a32"/>
+      <path d="M28 31v18h246" stroke="#302a2a" fill="none"/>
+      <text x="47" y="32" fill="#f2ede7">Sales Dashboard</text>
+      <text x="47" y="54" fill="#aba29a" font-size="12" font-weight="400">Monthly metrics and targets</text>
+    </g>
+    <g transform="translate(420 358)">
+      <rect width="310" height="74" rx="14" fill="#1b1818" stroke="#302a2a"/>
+      <circle cx="28" cy="26" r="5" fill="#d43a32"/>
+      <path d="M28 31v18h246" stroke="#302a2a" fill="none"/>
+      <text x="47" y="32" fill="#f2ede7">Website Analytics</text>
+      <text x="47" y="54" fill="#aba29a" font-size="12" font-weight="400">Traffic trends and acquisition</text>
+    </g>
+    <g transform="translate(748 358)">
+      <rect width="348" height="74" rx="14" fill="#1b1818" stroke="#302a2a"/>
+      <circle cx="28" cy="26" r="5" fill="#58b88b"/>
+      <path d="M28 31v18h284" stroke="#302a2a" fill="none"/>
+      <text x="47" y="32" fill="#f2ede7">Quote Calculator</text>
+      <text x="47" y="54" fill="#aba29a" font-size="12" font-weight="400">Transparent pricing workflow</text>
+    </g>
+    <g transform="translate(92 450)">
+      <rect width="310" height="74" rx="14" fill="#1b1818" stroke="#302a2a"/>
+      <circle cx="28" cy="26" r="5" fill="#58b88b"/>
+      <path d="M28 31v18h246" stroke="#302a2a" fill="none"/>
+      <text x="47" y="32" fill="#f2ede7">Performance Reports</text>
+      <text x="47" y="54" fill="#aba29a" font-size="12" font-weight="400">Print and PDF export</text>
+    </g>
+    <g transform="translate(420 450)">
+      <rect width="310" height="74" rx="14" fill="#1b1818" stroke="#302a2a"/>
+      <circle cx="28" cy="26" r="5" fill="#58b88b"/>
+      <path d="M28 31v18h246" stroke="#302a2a" fill="none"/>
+      <text x="47" y="32" fill="#f2ede7">Commercial Invoices</text>
+      <text x="47" y="54" fill="#aba29a" font-size="12" font-weight="400">Validated document editing</text>
+    </g>
+    <g transform="translate(748 450)">
+      <rect width="348" height="74" rx="14" fill="#1b1818" stroke="#302a2a"/>
+      <circle cx="28" cy="26" r="5" fill="#d43a32"/>
+      <path d="M28 31v18h284" stroke="#302a2a" fill="none"/>
+      <text x="47" y="32" fill="#f2ede7">Quick Reference</text>
+      <text x="47" y="54" fill="#aba29a" font-size="12" font-weight="400">Searchable operational guidance</text>
+    </g>
+  </g>
+</svg>

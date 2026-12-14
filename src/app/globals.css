@@ -1,0 +1,193 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --color-canvas: #0a0909;
+  --color-surface: #131111;
+  --color-raised: #1b1818;
+  --color-ink: #f2ede7;
+  --color-muted: #aba29a;
+  --color-line: #302a2a;
+  --color-primary: #b72e28;
+  --color-signal: #df453c;
+  --color-signal-solid: #b72e28;
+  --color-signal-soft: #321817;
+  --color-info: #7596bb;
+  --color-success: #58b88b;
+  --color-warning: #d6a04e;
+  --color-negative: #eb625b;
+  --radius-control: 0.5rem;
+  --radius-panel: 0.75rem;
+  --scrollbar-thumb: #544b49;
+  --scrollbar-thumb-hover: #706562;
+  --scrollbar-track: #0a0909;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+    scrollbar-width: thin;
+  }
+
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+
+  *::-webkit-scrollbar-thumb {
+    border: 2px solid var(--scrollbar-track);
+    border-radius: 999px;
+    background: var(--scrollbar-thumb);
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: var(--scrollbar-thumb-hover);
+  }
+
+  html {
+    min-height: 100%;
+    background: var(--color-canvas);
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    min-height: 100%;
+    margin: 0;
+    background: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a {
+    cursor: pointer;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button {
+    font: inherit;
+  }
+
+  ::selection {
+    background: var(--color-signal);
+    color: var(--color-canvas);
+  }
+}
+
+@media (forced-colors: active) {
+  * {
+    scrollbar-color: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+.report-positive {
+  color: #167856;
+}
+
+.report-negative {
+  color: #b4232f;
+}
+
+.report-muted {
+  color: #64748b;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  :root {
+    color-scheme: light;
+  }
+
+  body {
+    background: #ffffff !important;
+  }
+
+  .app-sidebar,
+  .app-mobile-header,
+  .reports-workspace-controls,
+  .reports-preview-label,
+  .invoice-workspace-controls,
+  .invoice-editor,
+  .invoice-preview-label {
+    display: none !important;
+  }
+
+  .app-shell,
+  .app-content,
+  .app-main,
+  .app-main > div,
+  .invoice-preview-panel,
+  .invoice-preview-shell {
+    display: block !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: #ffffff !important;
+  }
+
+  #performance-report-preview,
+  #commercial-invoice-preview {
+    position: static !important;
+    width: 100%;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  #performance-report-preview .report-body {
+    padding: 8mm 0;
+  }
+
+  #performance-report-preview .report-header,
+  #performance-report-preview .report-footer {
+    margin-inline: 0;
+  }
+
+  #performance-report-preview section,
+  #performance-report-preview .report-card,
+  #performance-report-preview .report-section,
+  #performance-report-preview .report-table tr {
+    break-inside: avoid;
+  }
+
+  #commercial-invoice-preview {
+    min-width: 0 !important;
+    color: #1e293b !important;
+  }
+
+  #commercial-invoice-preview tr,
+  #commercial-invoice-preview footer {
+    break-inside: avoid;
+  }
+}
+

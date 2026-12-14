@@ -1,0 +1,21 @@
+{
+  "profile": "product-admin",
+  "sourceRoots": ["src"],
+  "locale": "en-US",
+  "canonicalMap": "UX-CONTRACT.md",
+  "requiredCapabilities": ["Select/Listbox", "Date", "Form", "Scrollbar"],
+  "ownership": {
+    "Select/Listbox": "native",
+    "Date": "native",
+    "Form": "feature-controlled",
+    "Scrollbar": "global-stylesheet"
+  },
+  "requiredCommands": ["typecheck"],
+  "commands": {
+    "typecheck": "./node_modules/.bin/tsc --noEmit"
+  },
+  "evidence": {
+    "designContext": "DESIGN.md",
+    "behaviorContract": "UX-CONTRACT.md"
+  }
+}
