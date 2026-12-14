@@ -67,9 +67,15 @@ Performance reports and commercial invoices are generated entirely in the browse
 
 Print styles remove application navigation and editing controls from layout, then present only the light report or invoice document. No document is sent to a server.
 
+## Live demo
+
+Open the hosted demo: <https://distortionza.github.io/operations-hub-demo/>
+
+The build is fully static. `.github/workflows/deploy-pages.yml` runs `npm run build` with `GITHUB_PAGES=true`, which turns on `output: "export"` and the `/operations-hub-demo` base path in `next.config.ts`, then publishes `out/` to GitHub Pages on every push to `main`.
+
 ## Vercel deployment
 
-The repository is ready for a standard Vercel Next.js deployment:
+The repository is also ready for a standard Vercel Next.js deployment:
 
 1. Import the repository.
 2. Allow Vercel to detect Next.js and npm from `package.json` and `package-lock.json`.
