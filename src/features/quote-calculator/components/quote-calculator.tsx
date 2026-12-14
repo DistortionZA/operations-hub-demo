@@ -107,10 +107,10 @@ export function QuoteCalculator() {
       <header className="border-b border-line pb-5">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Synthetic pricing workspace</p>
-            <h1 className="mt-2 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Demo quote calculator</h1>
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Pricing workspace</p>
+            <h1 className="mt-2 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Quote calculator</h1>
             <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
-              Build a fictional decorated-product quote using local catalogue values and a deliberately simple formula. This is not commercial pricing.
+              Build a decorated-product quote from the catalogue with a transparent price breakdown.
             </p>
           </div>
           <button
@@ -131,7 +131,7 @@ export function QuoteCalculator() {
                 <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">Quote input</p>
                 <h2 id="quote-details-heading" className="mt-1 font-display text-lg font-semibold text-ink">Product and quantity</h2>
               </div>
-              <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-muted">Demo catalogue · synthetic USD</p>
+              <p className="font-mono text-[9px] uppercase tracking-[0.12em] text-muted">Catalogue · USD</p>
             </div>
 
             <div className="mt-5 grid gap-4 sm:grid-cols-[minmax(0,1fr)_10rem]">
@@ -142,7 +142,7 @@ export function QuoteCalculator() {
                     <option key={candidate.id} value={candidate.id}>{candidate.name} · {formatMoney(candidate.baseUnitPrice)}</option>
                   ))}
                 </select>
-                <span className="font-normal leading-5 text-muted">{product.category} · fictional base price per unit</span>
+                <span className="font-normal leading-5 text-muted">{product.category} · base price per unit</span>
               </label>
 
               <label className="grid content-start gap-2 text-xs font-medium text-muted">
@@ -248,14 +248,14 @@ export function QuoteCalculator() {
 
           <section className="rounded-panel border border-dashed border-line bg-surface/55 p-5" aria-labelledby="formula-heading">
             <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-signal">Transparent assumptions</p>
-            <h2 id="formula-heading" className="mt-1 font-display text-lg font-semibold text-ink">How this demo prices a quote</h2>
+            <h2 id="formula-heading" className="mt-1 font-display text-lg font-semibold text-ink">How a quote is priced</h2>
             <ol className="mt-4 grid gap-3 text-sm leading-6 text-muted sm:grid-cols-2">
               <li><strong className="text-ink">1. Unit cost:</strong> product base + decoration base + colour/design amount + position surcharge.</li>
-              <li><strong className="text-ink">2. Volume adjustment:</strong> a fictional 5% reduction applies at 50 units or more.</li>
+              <li><strong className="text-ink">2. Volume adjustment:</strong> a 5% reduction applies at 50 units or more.</li>
               <li><strong className="text-ink">3. Subtotal:</strong> rounded unit price × valid quantity.</li>
               <li><strong className="text-ink">4. Total:</strong> subtotal + selected flat setup and delivery charges.</li>
             </ol>
-            <p className="mt-4 text-xs leading-5 text-muted">All money values are synthetic USD and rounded to the nearest cent. No tax is included.</p>
+            <p className="mt-4 text-xs leading-5 text-muted">All money values are USD and rounded to the nearest cent. No tax is included.</p>
           </section>
         </form>
 
@@ -288,7 +288,7 @@ export function QuoteCalculator() {
                       <BreakdownRow label={decorationMethod === "screen-print" ? "Print base" : "Embroidery base"} value={formatMoney(calculation.decorationBasePerUnit)} />
                       <BreakdownRow label={`${detailCount} ${decorationMethod === "screen-print" ? "colour" : "design"}${detailCount === 1 ? "" : "s"}`} value={formatMoney(calculation.decorationDetailPerUnit)} />
                       <BreakdownRow label={`${positionLabel} position`} value={formatMoney(calculation.positionSurchargePerUnit)} />
-                      {calculation.volumeDiscountPerUnit > 0 ? <BreakdownRow label="Demo volume adjustment" value={`−${formatMoney(calculation.volumeDiscountPerUnit)}`} tone="discount" /> : null}
+                      {calculation.volumeDiscountPerUnit > 0 ? <BreakdownRow label="Volume adjustment" value={`−${formatMoney(calculation.volumeDiscountPerUnit)}`} tone="discount" /> : null}
                       <BreakdownRow label="Unit price" value={formatMoney(calculation.unitPrice)} emphasis />
                     </dl>
                   </div>

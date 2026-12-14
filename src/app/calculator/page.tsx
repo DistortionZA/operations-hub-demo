@@ -3,7 +3,7 @@ import { QuoteCalculator } from "@/features/quote-calculator/components/quote-ca
 
 export const metadata: Metadata = {
   title: "Quote Calculator",
-  description: "Build a fictional quote with transparent local pricing calculations and validation.",
+  description: "Build a quote with transparent pricing calculations and validation.",
 };
 
 export default function CalculatorPage() {

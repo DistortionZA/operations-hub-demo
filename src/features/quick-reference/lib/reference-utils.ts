@@ -43,6 +43,5 @@ export function formatReferenceCopy(record: QuickReferenceRecord) {
   ];
   if (record.example) sections.push("", `Example: ${record.example}`);
   if (record.note) sections.push("", `Note: ${record.note}`);
-  sections.push("", "Operations Hub - Synthetic Data");
   return sections.join("\n");
 }

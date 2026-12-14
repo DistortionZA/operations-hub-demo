@@ -39,8 +39,6 @@ function paginateLines(lines: readonly PreparedLine[]) {
 
 function addFooter(commands: string[], pageNumber: number, pageCount: number) {
   commands.push(line(46, 74, 566, 74));
-  commands.push(text("Portfolio demonstration only. All commercial information in this document is fictional.", 46, 55, 8, "F2", "0.35 0.48 0.65"));
-  commands.push(text("Not a real invoice and not connected to a production system.", 46, 41, 8, "F1", "0.35 0.48 0.65"));
   commands.push(text(`USD | Client-side export | Page ${pageNumber} of ${pageCount}`, 410, 21, 7, "F1", "0.35 0.48 0.65"));
 }
 
@@ -72,9 +70,8 @@ function buildFirstPageHeader(invoice: CalculatedInvoice, commands: string[]) {
   commands.push(rectangle(0, 0, 612, 792, "1 1 1"));
   commands.push(rectangle(0, 692, 612, 100, "0.03 0.07 0.12"));
   commands.push(rectangle(46, 708, 42, 3, "0.35 0.65 1"));
-  commands.push(text("OPERATIONS HUB | PORTFOLIO DEMO", 46, 760, 8, "F2", "0.35 0.65 1"));
+  commands.push(text("OPERATIONS HUB", 46, 760, 8, "F2", "0.35 0.65 1"));
   commands.push(text("Commercial Invoice", 46, 727, 23, "F2", "1 1 1"));
-  commands.push(text("SYNTHETIC COMMERCIAL INFORMATION", 400, 758, 7, "F2", "1 1 1"));
   commands.push(text(`Reference: ${invoice.draft.reference}`, 400, 737, 8, "F1", "0.82 0.87 0.94"));
   commands.push(text(`Date: ${formatInvoiceDate(invoice.draft.date)}`, 400, 722, 8, "F1", "0.82 0.87 0.94"));
 

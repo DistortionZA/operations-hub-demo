@@ -3,7 +3,7 @@ import { SalesDashboard } from "@/features/sales-dashboard/components/sales-dash
 
 export const metadata: Metadata = {
   title: "Sales Dashboard",
-  description: "Explore two years of anonymised monthly sales KPIs, profit, targets, year-on-year comparisons, and team views.",
+  description: "Explore two years of monthly sales KPIs, profit, targets, year-on-year comparisons, and team views.",
 };
 
 export default function SalesPage() {

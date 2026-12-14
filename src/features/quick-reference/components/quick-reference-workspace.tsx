@@ -83,7 +83,7 @@ function ReferenceCard({ record }: { record: QuickReferenceRecord }) {
               </ol>
             </div>
             {record.example ? <div className="rounded-control border border-signal/25 bg-signal-soft/45 p-3"><p className="font-mono text-[9px] uppercase tracking-[0.14em] text-signal">Example</p><p className="mt-2 break-words text-xs leading-5 text-ink">{record.example}</p></div> : null}
-            {record.note ? <p className="rounded-control border border-line bg-canvas/55 p-3 text-xs leading-5 text-muted"><strong className="text-ink">Demo note:</strong> {record.note}</p> : null}
+            {record.note ? <p className="rounded-control border border-line bg-canvas/55 p-3 text-xs leading-5 text-muted"><strong className="text-ink">Note:</strong> {record.note}</p> : null}
           </div>
         </details>
 
@@ -114,9 +114,9 @@ export function QuickReferenceWorkspace() {
   return (
     <div className="space-y-6">
       <header className="border-b border-line pb-5">
-        <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Synthetic knowledge workspace</p>
+        <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Knowledge workspace</p>
         <h1 className="mt-2 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Quick reference</h1>
-        <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">Search a fictional internal knowledge base for concise operating checks, example formats, and demonstration procedures.</p>
+        <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">Search the internal knowledge base for operating checks, example formats, and standard procedures.</p>
       </header>
 
       <section className="rounded-panel border border-line bg-surface/90 p-4 sm:p-5" aria-labelledby="reference-search-heading">
@@ -170,7 +170,7 @@ export function QuickReferenceWorkspace() {
         <section className="rounded-panel border border-dashed border-line bg-surface/65 px-5 py-12 text-center" aria-labelledby="reference-empty-heading">
           <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-signal">No matches</p>
           <h2 id="reference-empty-heading" className="mt-2 font-display text-xl font-semibold text-ink">No references match these filters</h2>
-          <p className="mx-auto mt-2 max-w-md text-sm leading-6 text-muted">Try a broader search or return to the complete fictional reference library.</p>
+          <p className="mx-auto mt-2 max-w-md text-sm leading-6 text-muted">Try a broader search or return to the complete reference library.</p>
           {filtersActive ? <button type="button" onClick={clearFilters} className="mt-5 min-h-11 cursor-pointer rounded-control border border-signal/60 bg-signal-soft px-4 text-sm font-semibold text-ink transition-colors hover:bg-signal/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal">Clear search and filters</button> : null}
         </section>
       )}

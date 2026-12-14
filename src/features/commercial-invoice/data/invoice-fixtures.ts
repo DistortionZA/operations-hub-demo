@@ -15,75 +15,75 @@ export type InvoiceProduct = {
 
 export const demoSenders: readonly InvoiceParty[] = [
   {
-    id: "northstar-demo",
-    name: "Northstar Demo Supply Co.",
-    contact: "Demo Accounts Desk",
-    addressLines: ["18 Fictional Foundry Lane", "Sample Harbor, OR 97000", "United States"],
-    email: "accounts@northstar-demo.example",
+    id: "northstar-supply",
+    name: "Northstar Supply Co.",
+    contact: "Accounts Desk",
+    addressLines: ["18 Foundry Lane", "Harbor City, OR 97000", "United States"],
+    email: "accounts@northstarsupply.example",
   },
   {
-    id: "blue-mesa-sample",
-    name: "Blue Mesa Sample Works",
-    contact: "Portfolio Dispatch",
-    addressLines: ["402 Mockup Avenue", "Invented Springs, CO 80000", "United States"],
-    email: "dispatch@bluemesa-sample.example",
+    id: "blue-mesa-works",
+    name: "Blue Mesa Works",
+    contact: "Dispatch Team",
+    addressLines: ["402 Mesa Avenue", "Cedar Springs, CO 80000", "United States"],
+    email: "dispatch@bluemesaworks.example",
   },
   {
     id: "cedar-loop-studio",
     name: "Cedar Loop Studio LLC",
-    contact: "Synthetic Trade Team",
-    addressLines: ["77 Demonstration Way", "Example Grove, WA 98000", "United States"],
-    email: "trade@cedarloop-demo.example",
+    contact: "Trade Team",
+    addressLines: ["77 Loom Way", "Elm Grove, WA 98000", "United States"],
+    email: "trade@cedarloopsstudio.example",
   },
 ] as const;
 
 export const demoRecipients: readonly InvoiceParty[] = [
   {
-    id: "atlas-demo-retail",
-    name: "Atlas Demo Retail",
-    contact: "Fictional Receiving",
-    addressLines: ["12 Prototype Parade", "Placeholder City, NY 10000", "United States"],
-    email: "receiving@atlas-demo.example",
+    id: "atlas-retail",
+    name: "Atlas Retail",
+    contact: "Receiving Desk",
+    addressLines: ["12 Parcel Parade", "Harbor City, NY 10000", "United States"],
+    email: "receiving@atlasretail.example",
   },
   {
-    id: "brightline-sample-market",
-    name: "Brightline Sample Market",
-    contact: "Demo Purchasing",
-    addressLines: ["86 Concept Street", "Trial Point, CA 90000", "United States"],
-    email: "purchasing@brightline-sample.example",
+    id: "brightline-market",
+    name: "Brightline Market",
+    contact: "Purchasing Desk",
+    addressLines: ["86 Market Street", "Trial Point, CA 90000", "United States"],
+    email: "purchasing@brightlinemarket.example",
   },
   {
-    id: "fieldnote-fictional-goods",
-    name: "Fieldnote Fictional Goods",
-    contact: "Portfolio Stockroom",
-    addressLines: ["205 Imaginary Road", "Model Falls, IL 60000", "United States"],
-    email: "stockroom@fieldnote-fictional.example",
+    id: "fieldnote-goods",
+    name: "Fieldnote Goods",
+    contact: "Stockroom",
+    addressLines: ["205 Depot Road", "Model Falls, IL 60000", "United States"],
+    email: "stockroom@fieldnotegoods.example",
   },
   {
-    id: "junction-demo-outfitters",
-    name: "Junction Demo Outfitters",
-    contact: "Sample Operations",
-    addressLines: ["9 Scenario Square", "Example Ridge, TX 75000", "United States"],
-    email: "operations@junction-demo.example",
+    id: "junction-outfitters",
+    name: "Junction Outfitters",
+    contact: "Operations Desk",
+    addressLines: ["9 Square Street", "Ridgeway, TX 75000", "United States"],
+    email: "operations@junctionoutfitters.example",
   },
   {
-    id: "paperplane-concept-store",
-    name: "Paperplane Concept Store",
-    contact: "Synthetic Buyer",
-    addressLines: ["314 Test Case Boulevard", "Mock Harbor, MA 02000", "United States"],
-    email: "buyer@paperplane-concept.example",
+    id: "paperplane-store",
+    name: "Paperplane Store",
+    contact: "Buying Team",
+    addressLines: ["314 Case Boulevard", "Mock Harbour, MA 02000", "United States"],
+    email: "buyer@paperplanestore.example",
   },
 ] as const;
 
 export const demoInvoiceProducts: readonly InvoiceProduct[] = [
-  { id: "field-notebook", name: "Field Notebook", description: "A5 recycled-paper notebook, fictional sample product", unitPrice: 9.5 },
-  { id: "canvas-organizer", name: "Canvas Organizer", description: "Compact cotton desk organizer, fictional sample product", unitPrice: 18.75 },
-  { id: "studio-bottle", name: "Studio Bottle", description: "Insulated 600 ml bottle, fictional sample product", unitPrice: 22 },
-  { id: "transit-pouch", name: "Transit Pouch", description: "Zipped utility pouch, fictional sample product", unitPrice: 12.4 },
-  { id: "signal-desk-lamp", name: "Signal Desk Lamp", description: "USB-C task lamp, fictional sample product", unitPrice: 34.5 },
-  { id: "modular-tray", name: "Modular Tray", description: "Stackable desktop tray, fictional sample product", unitPrice: 16.25 },
-  { id: "workshop-tumbler", name: "Workshop Tumbler", description: "Double-wall sample tumbler, fictional sample product", unitPrice: 14.8 },
-  { id: "archive-folio", name: "Archive Folio", description: "Document folio with elastic closure, fictional sample product", unitPrice: 27.3 },
+  { id: "field-notebook", name: "Field Notebook", description: "A5 recycled-paper notebook", unitPrice: 9.5 },
+  { id: "canvas-organizer", name: "Canvas Organizer", description: "Compact cotton desk organizer", unitPrice: 18.75 },
+  { id: "studio-bottle", name: "Studio Bottle", description: "Insulated 600 ml bottle", unitPrice: 22 },
+  { id: "transit-pouch", name: "Transit Pouch", description: "Zipped utility pouch", unitPrice: 12.4 },
+  { id: "signal-desk-lamp", name: "Signal Desk Lamp", description: "USB-C task lamp", unitPrice: 34.5 },
+  { id: "modular-tray", name: "Modular Tray", description: "Stackable desktop tray", unitPrice: 16.25 },
+  { id: "workshop-tumbler", name: "Workshop Tumbler", description: "Double-wall tumbler", unitPrice: 14.8 },
+  { id: "archive-folio", name: "Archive Folio", description: "Document folio with elastic closure", unitPrice: 27.3 },
 ] as const;
 
 export function createDemoInvoiceDate(now = new Date()) {
@@ -91,5 +91,5 @@ export function createDemoInvoiceDate(now = new Date()) {
 }
 
 export function createDemoInvoiceReference(date: string) {
-  return `DEMO-INV-${date.replaceAll("-", "")}-01`;
+  return `INV-${date.replaceAll("-", "")}-01`;
 }

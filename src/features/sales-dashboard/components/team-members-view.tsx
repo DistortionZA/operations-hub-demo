@@ -35,7 +35,7 @@ export function TeamMembersView({ year, month }: { year: number; month: number }
       <Section
         eyebrow="Team"
         title={`${monthName(month)} ${year}`}
-        description="Three dashboard account managers, labelled A to C for this demo. Profit is reported from July 2026."
+        description="Three dashboard account managers, labelled A to C. Profit is reported from July 2026."
       >
         <div className="mt-5 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {visibleMembers.map((member) => {

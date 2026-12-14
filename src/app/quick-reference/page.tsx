@@ -3,7 +3,7 @@ import { QuickReferenceWorkspace } from "@/features/quick-reference/components/q
 
 export const metadata: Metadata = {
   title: "Quick Reference",
-  description: "Search, filter, expand, and copy fictional operations reference records.",
+  description: "Search, filter, expand, and copy operations reference records.",
 };
 
 export default function QuickReferencePage() {

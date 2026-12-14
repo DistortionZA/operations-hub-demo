@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { DemoIndicator } from "@/components/demo-indicator";
 import { Icon } from "@/components/icon";
 import { navigationItems } from "@/config/navigation";
 
@@ -138,12 +137,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           </p>
           <Navigation pathname={pathname} />
         </div>
-        <div className="border-t border-line p-4">
-          <DemoIndicator compact />
-          <p className="mt-3 text-xs leading-5 text-muted">
-            Local demonstration. No production systems connected.
-          </p>
-        </div>
       </aside>
 
       <div className="app-content min-w-0">
@@ -161,9 +154,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             >
               <Icon name="menu" className="size-5" />
             </button>
-          </div>
-          <div className="mt-3">
-            <DemoIndicator compact />
           </div>
         </header>
 
@@ -199,12 +189,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   Workspace
                 </p>
                 <Navigation pathname={pathname} onNavigate={() => setMobileOpen(false)} />
-              </div>
-              <div className="border-t border-line p-4">
-                <DemoIndicator compact />
-                <p className="mt-3 text-xs leading-5 text-muted">
-                  Local demonstration. No production systems connected.
-                </p>
               </div>
             </div>
           </div>

@@ -3,7 +3,7 @@ import { WebsiteAnalyticsDashboard } from "@/features/website-analytics/componen
 
 export const metadata: Metadata = {
   title: "Website Analytics",
-  description: "Review synthetic traffic trends, acquisition channels, locations, and top pages.",
+  description: "Review traffic trends, acquisition channels, locations, and top pages.",
 };
 
 export default function AnalyticsPage() {

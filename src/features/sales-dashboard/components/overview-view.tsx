@@ -71,7 +71,7 @@ function ComparisonBlock({ eyebrow, current, previous, previousLabel, footNote, 
       notes={
         !previous ? (
           <div className="mt-3">
-            <DataNote>No comparable month exists in the demo data, so this comparison stays empty.</DataNote>
+            <DataNote>No earlier month is recorded, so this comparison stays empty.</DataNote>
           </div>
         ) : null
       }

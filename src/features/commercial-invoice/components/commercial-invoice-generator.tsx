@@ -109,7 +109,7 @@ export function CommercialInvoiceGenerator() {
     if (!prepareDocument()) return;
     downloadBlob(
       createCommercialInvoicePdf(invoice),
-      `demo-commercial-invoice-${draft.reference.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "draft"}.pdf`,
+      `commercial-invoice-${draft.reference.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "draft"}.pdf`,
     );
   }
 
@@ -128,9 +128,9 @@ export function CommercialInvoiceGenerator() {
       <header className="invoice-workspace-controls border-b border-line pb-5">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Synthetic document workspace</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Invoice workspace</p>
             <h1 className="mt-2 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Commercial invoice generator</h1>
-            <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">Create a fictional USD invoice from local demo companies and products. No document is stored or sent anywhere.</p>
+            <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">Create a USD invoice from the sender, recipient, and product lists.</p>
           </div>
           <div className="grid grid-cols-3 gap-2 sm:flex">
             <button type="button" onClick={resetDemo} className="min-h-11 cursor-pointer rounded-control border border-line px-3 text-sm font-semibold text-muted transition-colors hover:border-signal/50 hover:bg-raised hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signal">Reset invoice</button>
@@ -189,16 +189,15 @@ export function CommercialInvoiceGenerator() {
         </div>
 
         <section className="invoice-preview-panel min-w-0 xl:sticky xl:top-6" aria-labelledby="invoice-preview-heading">
-          <div className="invoice-preview-label mb-3 flex flex-wrap items-end justify-between gap-2"><div><p className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">Live document</p><h2 id="invoice-preview-heading" className="mt-1 font-display text-lg font-semibold text-ink">Invoice preview</h2></div><p className="font-mono text-[9px] uppercase tracking-[0.12em] text-signal">Synthetic data · USD</p></div>
+          <div className="invoice-preview-label mb-3 flex flex-wrap items-end justify-between gap-2"><div><p className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted">Live document</p><h2 id="invoice-preview-heading" className="mt-1 font-display text-lg font-semibold text-ink">Invoice preview</h2></div><p className="font-mono text-[9px] uppercase tracking-[0.12em] text-signal">USD</p></div>
           <div className="invoice-preview-shell overflow-x-auto rounded-panel border border-line bg-surface/80 p-3 sm:p-4">
             <article id="commercial-invoice-preview" className="invoice-document min-w-[38rem] bg-white text-slate-800 shadow-[0_18px_45px_rgba(0,0,0,0.24)]" aria-label="Commercial invoice preview">
-              <header className="bg-[#131111] px-7 py-7 text-white"><p className="font-mono text-[8px] uppercase tracking-[0.18em] text-[#eb625b]">Operations Hub | Portfolio Demo</p><div className="mt-3 flex items-end justify-between gap-6"><div><h3 className="font-display text-2xl font-semibold">Commercial invoice</h3><p className="mt-1 text-[10px] uppercase tracking-[0.13em] text-slate-300">Synthetic commercial information</p></div><dl className="text-right text-[10px] leading-5 text-slate-300"><div><dt className="inline font-semibold text-white">Reference: </dt><dd className="inline">{draft.reference || "Not set"}</dd></div><div><dt className="inline font-semibold text-white">Date: </dt><dd className="inline">{formatInvoiceDate(draft.date)}</dd></div></dl></div></header>
+              <header className="bg-[#131111] px-7 py-7 text-white"><p className="font-mono text-[8px] uppercase tracking-[0.18em] text-[#eb625b]">Operations Hub</p><div className="mt-3 flex items-end justify-between gap-6"><div><h3 className="font-display text-2xl font-semibold">Commercial invoice</h3></div><dl className="text-right text-[10px] leading-5 text-slate-300"><div><dt className="inline font-semibold text-white">Reference: </dt><dd className="inline">{draft.reference || "Not set"}</dd></div><div><dt className="inline font-semibold text-white">Date: </dt><dd className="inline">{formatInvoiceDate(draft.date)}</dd></div></dl></div></header>
               <div className="space-y-7 px-7 py-7">
                 <div className="grid grid-cols-2 gap-10"><AddressBlock label="From" party={invoice.sender} /><AddressBlock label="Bill to" party={invoice.recipient} /></div>
                 <table className="w-full table-fixed border-collapse text-left text-[10px]"><thead className="bg-slate-900 text-white"><tr><th className="w-[52%] px-3 py-2 font-semibold">Item / description</th><th className="w-[10%] px-2 py-2 text-right font-semibold">Qty</th><th className="w-[18%] px-2 py-2 text-right font-semibold">Unit</th><th className="w-[20%] px-3 py-2 text-right font-semibold">Total</th></tr></thead><tbody>{invoice.lines.map((line) => <tr key={line.id} className="border-b border-slate-200 align-top"><td className="px-3 py-3"><strong className="block text-slate-950">{line.productName}</strong><span className="mt-1 block break-words leading-4 text-slate-500">{line.description || "Description not set"}</span></td><td className="px-2 py-3 text-right tabular-nums">{line.quantityValue || "—"}</td><td className="px-2 py-3 text-right tabular-nums">{formatUsd(line.unitPriceValue)}</td><td className="px-3 py-3 text-right font-semibold tabular-nums text-slate-950">{formatUsd(line.lineTotal)}</td></tr>)}</tbody></table>
                 <dl className="ml-auto w-56 text-xs"><div className="flex justify-between border-b border-slate-200 py-2"><dt className="text-slate-500">Subtotal</dt><dd className="font-semibold tabular-nums">{formatUsd(invoice.subtotal)}</dd></div><div className="flex justify-between border-b border-slate-200 py-2"><dt className="text-slate-500">Shipping</dt><dd className="font-semibold tabular-nums">{formatUsd(invoice.shipping)}</dd></div><div className="flex justify-between pt-3 text-sm"><dt className="font-bold text-slate-950">Invoice total</dt><dd className="font-bold tabular-nums text-[#b4232f]">{formatUsd(invoice.total)}</dd></div></dl>
               </div>
-              <footer className="border-t border-slate-200 bg-slate-50 px-7 py-4 text-[9px] leading-4 text-slate-500">Portfolio demonstration only. Every company, address, product, reference, and price shown here is fictional. This is not a real commercial invoice.</footer>
             </article>
           </div>
         </section>

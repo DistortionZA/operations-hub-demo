@@ -135,7 +135,7 @@ function LocationDistribution({ report }: { report: AnalyticsReport }) {
           <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">Geographic distribution</p>
           <h2 id="locations-heading" className="mt-1 font-display text-lg font-semibold text-ink">Visitor locations</h2>
         </div>
-        <p className="text-xs text-muted">Fictional regional map</p>
+        <p className="text-xs text-muted">Regional map</p>
       </div>
 
       <div className="mt-5 grid gap-5 lg:grid-cols-[minmax(0,1.7fr)_minmax(16rem,0.8fr)]">
@@ -163,7 +163,7 @@ function LocationDistribution({ report }: { report: AnalyticsReport }) {
               </button>
             );
           })}
-          <span className="absolute bottom-3 left-3 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">Synthetic coordinate field</span>
+          <span className="absolute bottom-3 left-3 font-mono text-[9px] uppercase tracking-[0.12em] text-muted">Approximate coordinates</span>
         </div>
 
         <div className="min-w-0">
@@ -211,7 +211,7 @@ function TopPagesTable({ report }: { report: AnalyticsReport }) {
 
       <div className="mt-5 overflow-x-auto">
         <table className="w-full min-w-[34rem] border-collapse text-left text-sm">
-          <caption className="sr-only">Top fictional website pages for the selected period</caption>
+          <caption className="sr-only">Top website pages for the selected period</caption>
           <thead>
             <tr className="border-b border-line font-mono text-[9px] uppercase tracking-[0.12em] text-muted">
               <th scope="col" className="pb-3 pr-4 font-medium">Page</th>
@@ -280,10 +280,10 @@ export function WebsiteAnalyticsDashboard() {
       <header className="border-b border-line pb-5">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Synthetic website workspace</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Website workspace</p>
             <h1 className="mt-2 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Website analytics</h1>
             <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
-              Explore 60 days of locally modelled traffic activity across trends, channels, locations, and content.
+              Explore 60 days of traffic activity across trends, channels, locations, and content.
             </p>
           </div>
           <div>

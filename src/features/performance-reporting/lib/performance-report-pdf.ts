@@ -28,10 +28,9 @@ function buildContent({ month, metrics, previousMonth, previousMetrics }: Perfor
 
   commands.push(rectangle(0, 690, 612, 102, "0.03 0.07 0.12"));
   commands.push(rectangle(46, 704, 38, 3, "0.35 0.65 1"));
-  commands.push(text("OPERATIONS HUB | PORTFOLIO DEMO", 46, 760, 9, "F2", "0.35 0.65 1"));
+  commands.push(text("OPERATIONS HUB", 46, 760, 9, "F2", "0.35 0.65 1"));
   commands.push(text("Performance Report", 46, 730, 24, "F2", "1 1 1"));
   commands.push(text(month.label, 46, 711, 11, "F1", "0.78 0.84 0.92"));
-  commands.push(text("SYNTHETIC DATA", 474, 752, 8, "F2", "1 1 1"));
   commands.push(text("Generated locally", 474, 736, 8, "F1", "0.78 0.84 0.92"));
 
   commands.push(text("EXECUTIVE SUMMARY", 46, 658, 8, "F2", "0.35 0.48 0.65"));
@@ -90,14 +89,12 @@ function buildContent({ month, metrics, previousMonth, previousMetrics }: Perfor
       commands.push(line(46, y - 10, 566, y - 10, "0.9 0.92 0.95", 0.6));
     });
   } else {
-    commands.push(text("No preceding demo month is available for comparison.", 46, 315, 10, "F2"));
-    commands.push(text(`${month.label} is the first month in this synthetic dataset.`, 46, 294, 9, "F1", "0.35 0.48 0.65"));
+    commands.push(text("No earlier month is available for comparison.", 46, 315, 10, "F2"));
+    commands.push(text(`${month.label} is the first month on record.`, 46, 294, 9, "F1", "0.35 0.48 0.65"));
   }
 
   commands.push(line(46, 74, 566, 74));
-  commands.push(text("Portfolio demonstration only - all values are synthetic and locally stored.", 46, 54, 8, "F2", "0.35 0.48 0.65"));
-  commands.push(text("No production systems, customer information, or external data sources are connected.", 46, 40, 8, "F1", "0.35 0.48 0.65"));
-  commands.push(text("Operations Hub | Portfolio Demo", 432, 22, 7, "F1", "0.55 0.25 0.24"));
+  commands.push(text("Operations Hub", 432, 22, 7, "F1", "0.55 0.25 0.24"));
   return commands.join("\n");
 }
 

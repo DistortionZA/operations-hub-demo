@@ -4,24 +4,24 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Operations Hub | Portfolio Demo",
+    default: "Operations Hub",
     template: "%s | Operations Hub",
   },
   description:
-    "A standalone, interactive portfolio demonstration of a custom operations management platform.",
+    "A custom operations management platform for dashboards, calculations, reporting, invoices, and reference workflows.",
   applicationName: "Operations Hub",
   openGraph: {
     type: "website",
-    title: "Operations Hub | Portfolio Demo",
+    title: "Operations Hub",
     description:
-      "An interactive portfolio demonstration of dashboards, calculations, reporting, invoices, and operational reference workflows.",
+      "Dashboards, calculations, reporting, invoices, and operational reference workflows in one workspace.",
     siteName: "Operations Hub",
     images: [{ url: "/operations-hub-preview.svg", width: 1200, height: 630, alt: "Operations Hub console preview" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Operations Hub | Portfolio Demo",
-    description: "A standalone operations management portfolio demonstration built with Next.js, React, and TypeScript.",
+    title: "Operations Hub",
+    description: "A custom operations management platform built with Next.js, React, and TypeScript.",
     images: ["/operations-hub-preview.svg"],
   },
   robots: {

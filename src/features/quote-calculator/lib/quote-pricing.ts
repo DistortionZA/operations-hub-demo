@@ -84,7 +84,7 @@ export function formatQuoteSummary(input: DemoQuoteInput, calculation: DemoQuote
     : input.detailCount === 1 ? "embroidery design" : "embroidery designs";
 
   return [
-    "DEMO QUOTE · SYNTHETIC PRICING",
+    "QUOTE SUMMARY",
     `${input.product.name} × ${input.quantity}`,
     `${decorationLabel} · ${input.detailCount} ${detailLabel} · ${position}`,
     `Unit price: ${formatMoney(calculation.unitPrice)}`,
@@ -92,7 +92,6 @@ export function formatQuoteSummary(input: DemoQuoteInput, calculation: DemoQuote
     `Setup fee: ${formatMoney(calculation.setupFee)}`,
     `Delivery: ${formatMoney(calculation.deliveryCharge)}`,
     `Total: ${formatMoney(calculation.total)}`,
-    "Portfolio demonstration only — not a commercial quote.",
   ].join("\n");
 }
 

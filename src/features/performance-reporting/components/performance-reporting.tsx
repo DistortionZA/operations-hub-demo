@@ -19,7 +19,7 @@ import { createPerformanceReportPdf } from "@/features/performance-reporting/lib
 import { downloadBlob } from "@/lib/browser-download";
 
 function comparison(current: number, previous: number | undefined, kind: "percent" | "points" = "percent") {
-  if (previous === undefined) return { label: "First demo month", positive: null };
+  if (previous === undefined) return { label: "First month", positive: null };
   const change = kind === "points" ? current - previous : percentageChange(current, previous);
   if (change === null) return { label: "Not available", positive: null };
   return {
@@ -58,11 +58,10 @@ function ReportPreview({ month, metrics, previousMonth, previousMetrics }: { mon
       <header className="report-header bg-[#131111] px-5 py-7 text-white sm:px-8 sm:py-9">
         <div className="flex flex-col gap-7 sm:flex-row sm:items-start sm:justify-between">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#eb625b]">Operations Hub | Portfolio Demo</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#eb625b]">Operations Hub</p>
             <h2 id="report-title" className="mt-3 font-display text-3xl font-semibold tracking-tight">Performance report</h2>
-            <p className="mt-1 text-sm text-slate-300">{month.label} · Synthetic USD</p>
+            <p className="mt-1 text-sm text-slate-300">{month.label} · USD</p>
           </div>
-          <div className="w-fit rounded-md border border-white/20 px-3 py-2 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-200">Synthetic data</div>
         </div>
       </header>
 
@@ -112,7 +111,7 @@ function ReportPreview({ month, metrics, previousMonth, previousMetrics }: { mon
         <section aria-labelledby="comparison-heading">
           <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Month over month</p>
           <h3 id="comparison-heading" className="mt-1 font-display text-lg font-semibold text-slate-950">
-            {previousMonth ? `${month.shortLabel} compared with ${previousMonth.shortLabel}` : "Comparison begins with the next demo month"}
+            {previousMonth ? `${month.shortLabel} compared with ${previousMonth.shortLabel}` : "Comparison begins with the next month"}
           </h3>
           {previousMetrics ? (
             <div className="mt-4 overflow-x-auto">
@@ -121,13 +120,10 @@ function ReportPreview({ month, metrics, previousMonth, previousMetrics }: { mon
                 <tbody>{comparisons.map((item) => <tr key={item.label} className="border-b border-slate-200 last:border-0"><th scope="row" className="py-3 pr-4 font-medium text-slate-700">{item.label}</th><td className="px-4 py-3 text-right font-semibold tabular-nums text-slate-950">{item.value}</td><td className="py-3 pl-4 text-right font-semibold tabular-nums"><Comparison current={item.current} previous={item.previous} kind={item.kind} /></td></tr>)}</tbody>
               </table>
             </div>
-          ) : <p className="mt-4 rounded-lg bg-slate-50 p-4 text-sm leading-6 text-slate-600">{month.label} is the first month in this synthetic dataset, so no preceding demo month is available.</p>}
+          ) : <p className="mt-4 rounded-lg bg-slate-50 p-4 text-sm leading-6 text-slate-600">{month.label} is the first month on record, so there is no earlier month to compare.</p>}
         </section>
       </div>
 
-      <footer className="report-footer border-t border-slate-200 bg-slate-50 px-5 py-5 text-xs leading-5 text-slate-500 sm:px-8">
-        Portfolio demonstration only. All figures are synthetic, locally stored, and disconnected from production systems, customer information, and external data sources.
-      </footer>
     </article>
   );
 }
@@ -159,9 +155,9 @@ export function PerformanceReporting() {
       <header className="reports-workspace-controls border-b border-line pb-5">
         <div className="flex flex-col gap-5 xl:flex-row xl:items-end xl:justify-between">
           <div>
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Synthetic reporting workspace</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Reporting workspace</p>
             <h1 className="mt-2 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Performance reporting</h1>
-            <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">Preview and export a client-side report built from local synthetic September and October reporting fixtures.</p>
+            <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">Preview and export a client-side report for the selected month.</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end">
             <div>

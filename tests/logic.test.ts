@@ -107,11 +107,11 @@ test("invoice calculation and validation share line, shipping, and grand-total r
 });
 
 test("Quick Reference combines category and text filters and copies the selected record", () => {
-  const results = filterReferenceRecords(syntheticReferenceRecords, "unique demo label", "Shipping & Logistics");
+  const results = filterReferenceRecords(syntheticReferenceRecords, "unique label", "Shipping & Logistics");
 
   assert.equal(results.length, 1);
   assert.equal(results[0].code, "LOG-402");
   const copied = formatReferenceCopy(results[0]);
   assert.match(copied, /Dispatch label check \(LOG-402\)/);
-  assert.match(copied, /SYN-TRACK-804-221/);
+  assert.match(copied, /TRK-804-221/);
 });

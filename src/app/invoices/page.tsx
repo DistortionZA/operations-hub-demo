@@ -3,7 +3,7 @@ import { CommercialInvoiceGenerator } from "@/features/commercial-invoice/compon
 
 export const metadata: Metadata = {
   title: "Commercial Invoices",
-  description: "Create, validate, preview, print, and export a fictional commercial invoice.",
+  description: "Create, validate, preview, print, and export a commercial invoice.",
 };
 
 export default function InvoicesPage() {

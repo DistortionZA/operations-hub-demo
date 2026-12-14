@@ -51,10 +51,10 @@ export function SalesDashboard() {
       <header className="border-b border-line pb-5">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Anonymised sales workspace</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-signal">Sales workspace</p>
             <h1 className="mt-2 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">Sales dashboard</h1>
             <p className="mt-2 text-sm leading-6 text-muted">
-              Two years of monthly company KPIs, targets, profit, year-on-year comparisons, and account manager views. Team names are anonymised for this demo.
+              Two years of monthly company KPIs, targets, profit, year-on-year comparisons, and account manager views.
             </p>
           </div>
 

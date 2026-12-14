@@ -106,7 +106,7 @@ export function CompanyProfitView({ year }: { year: number }) {
           </table>
         </div>
         <div className="mt-3">
-          <DataNote>Profit values are the sales dashboard monthly company profit. The anonymised demo keeps the real totals.</DataNote>
+          <DataNote>Profit values are the sales dashboard monthly company profit.</DataNote>
         </div>
       </Section>
     </div>
